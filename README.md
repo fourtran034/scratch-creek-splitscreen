@@ -4,7 +4,7 @@
 
 A free fan mod that lets two people play Marcus and Tessa on one PC. One player uses an Xbox-compatible gamepad; the other uses a keyboard and mouse. Both get their own camera, HUD, interaction prompts, subtitles, and phone and inventory UI. Audio is shared.
 
-**[Download the mod ZIP](https://github.com/fourtran034/scratch-creek-splitscreen/releases/latest/download/SplitScreenMod-v1.0.0.zip)** · **[Release notes](https://github.com/fourtran034/scratch-creek-splitscreen/releases/latest)** · **[Установка и управление на русском](README.ru.md)**
+**[Download on Nexus Mods](https://www.nexusmods.com/fearstofathomscratchcreek/mods/17)** · **[Download ZIP on GitHub](https://github.com/fourtran034/scratch-creek-splitscreen/releases/latest/download/SplitScreenMod-v1.0.0.zip)** · **[Release notes](https://github.com/fourtran034/scratch-creek-splitscreen/releases/latest)** · **[Установка и управление на русском](README.ru.md)**
 
 ## Quick start
 
